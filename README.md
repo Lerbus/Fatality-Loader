@@ -10,7 +10,7 @@ It only recreates the look and feel of the loader. Nothing gets injected or load
 
 ![Product window](screenshots/products.png)
 
-![Starting](screenshots/intro.png) ![Loading](screenshots/progress.png)
+![Starting](screenshots/intro.png) ![Loading](screenshots/progress.png) ![No products](screenshots/error.png)
 
 ## Building
 
